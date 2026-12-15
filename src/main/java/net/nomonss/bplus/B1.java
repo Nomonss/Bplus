@@ -4,6 +4,7 @@ import net.fabricmc.api.ModInitializer;
 
 import net.minecraft.resources.Identifier;
 
+import net.nomonss.bplus.block.ModBlocks;
 import net.nomonss.bplus.item.Kitems;
 import net.nomonss.creativemodetab.ModCreativeModeTabs;
 import org.slf4j.Logger;
@@ -18,6 +19,7 @@ public class B1 implements ModInitializer {
 	public void onInitialize() {
 		ModCreativeModeTabs.registerModCreativeModeTabs();
 		Kitems.registerKitems();
+		ModBlocks.registerModBlocks();
 	}
 
 	public static Identifier id(String path) {

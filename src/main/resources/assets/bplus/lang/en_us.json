@@ -1,6 +1,15 @@
 {
   "item.bplus.blackbone": "Black Bone",
   "item.bplus.blackbone_bonemeal": "Black Bone Bonemeal",
+  "item.bplus.titanium_ingot": "Titanium Ingot",
+  "item.bplus.magik_raw_ore": "Raw Magik Ore",
+  "item.bplus.magik": "Magik",
+  "item.bplus.barnacle_tooth": "Barnacle Tooth",
+  "item.bplus.magik_wand": "Magik Wand",
+  "block.bplus.blackbone_block": "Blackbone Block",
+  "block.bplus.magik_ore": "Magik Ore",
+  "block.bplus.deepslate_magik_ore": "Deepslate Magik Ore",
+  "block.bplus.magik_block": "Magik Block",
   "creativemodetab.B1.blackbone_items": "Blackbone Items",
   "creativemodetab.B1.blackbone_blocks": "Blackbone Blocks"
 }

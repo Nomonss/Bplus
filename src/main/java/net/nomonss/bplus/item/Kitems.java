@@ -11,10 +11,17 @@ import net.nomonss.bplus.B1;
 
 import java.util.function.Function;
 import net.minecraft.core.Registry;
+import net.nomonss.bplus.item.custom.BlackboneBonemealItem;
+import net.nomonss.bplus.item.custom.MagikWand;
 
 public class Kitems {
     public static final Item BLACKBONE = registerItem("blackbone", Item::new);
-    public static final Item BLACKBONE_BONEMEAL = registerItem("blackbone_bonemeal", Item::new);
+    public static final Item BLACKBONE_BONEMEAL = registerItem("blackbone_bonemeal", properties -> new BlackboneBonemealItem(properties));
+    public static final Item TITANIUM_INGOT = registerItem("titanium_ingot", Item::new);
+    public static final Item MAGIK_RAW_ORE = registerItem("magik_raw_ore", Item::new);
+    public static final Item MAGIK = registerItem("magik", Item::new);
+    public static final Item BARNACLE_TOOTH = registerItem("barnacle_tooth", Item::new);
+    public static final Item MAGIK_WAND = registerItem("magik_wand", properties -> new MagikWand(properties.durability(32)));
 
     private static Item registerItem(String name, Function<Item.Properties, Item> function){
         return Registry.register(BuiltInRegistries.ITEM, Identifier.fromNamespaceAndPath(B1.MOD_ID, name),
