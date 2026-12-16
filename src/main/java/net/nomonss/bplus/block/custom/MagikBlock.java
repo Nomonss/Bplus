@@ -41,3 +41,4 @@ public class MagikBlock extends Block {
         super.stepOn(level, pos, onState, entity);
     }
 }
+//idk dude
