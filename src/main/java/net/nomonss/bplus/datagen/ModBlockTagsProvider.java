@@ -17,12 +17,14 @@ public class ModBlockTagsProvider extends FabricTagsProvider.BlockTagsProvider {
     protected void addTags(HolderLookup.Provider registries) {
         valueLookupBuilder(BlockTags.MINEABLE_WITH_PICKAXE)
                 .add(ModBlocks.BLACKBONE_BLOCK)
+                .add(ModBlocks.MAGIK_BLOCK)
                 .add(ModBlocks.MAGIK_ORE)
                 .add(ModBlocks.DEEPSLATE_MAGIK_ORE);
         valueLookupBuilder(BlockTags.NEEDS_DIAMOND_TOOL)
                 .add(ModBlocks.BLACKBONE_BLOCK);
         valueLookupBuilder(BlockTags.NEEDS_IRON_TOOL)
                 .add(ModBlocks.MAGIK_ORE)
+                .add(ModBlocks.MAGIK_BLOCK)
                 .add(ModBlocks.DEEPSLATE_MAGIK_ORE);
     }
 }
