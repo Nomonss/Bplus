@@ -1,0 +1,32 @@
+{
+  "parent": "minecraft:recipes/root",
+  "criteria": {
+    "has_magik": {
+      "conditions": {
+        "items": [
+          {
+            "items": "bplus:magik"
+          }
+        ]
+      },
+      "trigger": "minecraft:inventory_changed"
+    },
+    "has_the_recipe": {
+      "conditions": {
+        "recipe": "bplus:magik_block"
+      },
+      "trigger": "minecraft:recipe_unlocked"
+    }
+  },
+  "requirements": [
+    [
+      "has_the_recipe",
+      "has_magik"
+    ]
+  ],
+  "rewards": {
+    "recipes": [
+      "bplus:magik_block"
+    ]
+  }
+}

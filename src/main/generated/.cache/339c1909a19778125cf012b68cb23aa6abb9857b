@@ -1,0 +1,4 @@
+// 26.1.2	-999999999-01-01T00:00:00	B1+/Tags for minecraft:block
+f96e79af968d0fd2fc528a7657ee2e09dabfc802 data/minecraft/tags/block/mineable/pickaxe.json
+518a4a90748db95bd86b516db771a07f557c53d4 data/minecraft/tags/block/needs_diamond_tool.json
+48d8789aab7f83ddbe14c7497146b4ccd30c78b9 data/minecraft/tags/block/needs_iron_tool.json

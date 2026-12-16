@@ -1,0 +1,11 @@
+{
+  "type": "minecraft:crafting_shapeless",
+  "category": "misc",
+  "group": "blackbone",
+  "ingredients": [
+    "bplus:blackbone"
+  ],
+  "result": {
+    "id": "bplus:blackbone_bonemeal"
+  }
+}

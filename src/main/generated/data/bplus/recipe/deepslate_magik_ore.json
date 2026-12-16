@@ -1,0 +1,16 @@
+{
+  "type": "minecraft:crafting_shaped",
+  "category": "misc",
+  "group": "magik",
+  "key": {
+    "R": "bplus:titanium_ingot"
+  },
+  "pattern": [
+    "RR",
+    "RR",
+    "RR"
+  ],
+  "result": {
+    "id": "bplus:deepslate_magik_ore"
+  }
+}

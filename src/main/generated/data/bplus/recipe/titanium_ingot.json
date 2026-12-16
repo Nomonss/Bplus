@@ -1,0 +1,18 @@
+{
+  "type": "minecraft:crafting_shaped",
+  "category": "misc",
+  "group": "titanium",
+  "key": {
+    "B": "minecraft:copper_ingot",
+    "D": "minecraft:gold_ingot",
+    "R": "minecraft:iron_ingot"
+  },
+  "pattern": [
+    "RRD",
+    "RBD",
+    "BB "
+  ],
+  "result": {
+    "id": "bplus:titanium_ingot"
+  }
+}

@@ -1,0 +1,32 @@
+{
+  "parent": "minecraft:recipes/root",
+  "criteria": {
+    "has_blackbone_block": {
+      "conditions": {
+        "items": [
+          {
+            "items": "bplus:blackbone_block"
+          }
+        ]
+      },
+      "trigger": "minecraft:inventory_changed"
+    },
+    "has_the_recipe": {
+      "conditions": {
+        "recipe": "bplus:blackbone"
+      },
+      "trigger": "minecraft:recipe_unlocked"
+    }
+  },
+  "requirements": [
+    [
+      "has_the_recipe",
+      "has_blackbone_block"
+    ]
+  ],
+  "rewards": {
+    "recipes": [
+      "bplus:blackbone"
+    ]
+  }
+}

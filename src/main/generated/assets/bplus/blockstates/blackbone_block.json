@@ -1,0 +1,7 @@
+{
+  "variants": {
+    "": {
+      "model": "bplus:block/blackbone_block"
+    }
+  }
+}

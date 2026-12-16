@@ -1,0 +1,19 @@
+{
+  "type": "minecraft:crafting_shaped",
+  "category": "equipment",
+  "group": "trident",
+  "key": {
+    "C": "minecraft:prismarine_crystals",
+    "H": "minecraft:heart_of_the_sea",
+    "S": "minecraft:prismarine_shard",
+    "T": "bplus:barnacle_tooth"
+  },
+  "pattern": [
+    " TH",
+    " ST",
+    "C  "
+  ],
+  "result": {
+    "id": "minecraft:trident"
+  }
+}

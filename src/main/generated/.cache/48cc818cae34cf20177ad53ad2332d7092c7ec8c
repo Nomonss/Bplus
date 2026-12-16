@@ -1,0 +1,5 @@
+// 26.1.2	-999999999-01-01T00:00:00	B1+/Block Loot Tables
+4eccd5bc3c6302e32454a06f8ebde7340cc40f91 data/bplus/loot_table/blocks/blackbone_block.json
+d80c70934020e0770f0b5000b92dba27e7e5857a data/bplus/loot_table/blocks/deepslate_magik_ore.json
+100b960d25e0ca6a0ef4634cdeb40c47b94b8149 data/bplus/loot_table/blocks/magik_block.json
+5e0ce397b404fec698ba46acc96f98394c694f34 data/bplus/loot_table/blocks/magik_ore.json

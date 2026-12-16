@@ -1,0 +1,11 @@
+{
+  "type": "minecraft:blasting",
+  "category": "blocks",
+  "cookingtime": 50,
+  "experience": 0.25,
+  "group": "magik",
+  "ingredient": "bplus:deepslate_magik_ore",
+  "result": {
+    "id": "bplus:magik"
+  }
+}

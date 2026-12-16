@@ -1,0 +1,17 @@
+{
+  "type": "minecraft:crafting_shaped",
+  "category": "misc",
+  "group": "magik_wand",
+  "key": {
+    "B": "minecraft:stick",
+    "R": "bplus:magik"
+  },
+  "pattern": [
+    " R ",
+    " B ",
+    " B "
+  ],
+  "result": {
+    "id": "bplus:magik_wand"
+  }
+}

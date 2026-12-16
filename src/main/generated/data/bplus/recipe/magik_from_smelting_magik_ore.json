@@ -1,0 +1,11 @@
+{
+  "type": "minecraft:smelting",
+  "category": "blocks",
+  "cookingtime": 100,
+  "experience": 0.25,
+  "group": "magik",
+  "ingredient": "bplus:magik_ore",
+  "result": {
+    "id": "bplus:magik"
+  }
+}

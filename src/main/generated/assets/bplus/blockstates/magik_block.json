@@ -1,0 +1,7 @@
+{
+  "variants": {
+    "": {
+      "model": "bplus:block/magik_block"
+    }
+  }
+}
