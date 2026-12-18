@@ -30,6 +30,80 @@ public class ModBlockLootTableProvider extends FabricBlockLootSubProvider {
     public void generate() {
         dropSelf(ModBlocks.BLACKBONE_BLOCK);
         dropSelf(ModBlocks.MAGIK_BLOCK);
+        dropSelf(ModBlocks.SMOOTH_STONE_STAIRS);
+        dropSelf(ModBlocks.SMOOTH_STONE_WALL);
+
+        // Teracotta stuff
+        dropSelf(ModBlocks.TERRACOTTA_STAIRS);
+        dropSelf(ModBlocks.TERRACOTTA_WALL);
+        add(ModBlocks.TERRACOTTA_SLAB, this::createSlabItemTable);
+
+        dropSelf(ModBlocks.WHITE_TERRACOTTA_STAIRS);
+        dropSelf(ModBlocks.WHITE_TERRACOTTA_WALL);
+        add(ModBlocks.WHITE_TERRACOTTA_SLAB, this::createSlabItemTable);
+
+        dropSelf(ModBlocks.ORANGE_TERRACOTTA_STAIRS);
+        dropSelf(ModBlocks.ORANGE_TERRACOTTA_WALL);
+        add(ModBlocks.ORANGE_TERRACOTTA_SLAB, this::createSlabItemTable);
+
+        dropSelf(ModBlocks.MAGENTA_TERRACOTTA_STAIRS);
+        dropSelf(ModBlocks.MAGENTA_TERRACOTTA_WALL);
+        add(ModBlocks.MAGENTA_TERRACOTTA_SLAB, this::createSlabItemTable);
+
+        dropSelf(ModBlocks.LIGHT_BLUE_TERRACOTTA_STAIRS);
+        dropSelf(ModBlocks.LIGHT_BLUE_TERRACOTTA_WALL);
+        add(ModBlocks.LIGHT_BLUE_TERRACOTTA_SLAB, this::createSlabItemTable);
+
+        dropSelf(ModBlocks.YELLOW_TERRACOTTA_STAIRS);
+        dropSelf(ModBlocks.YELLOW_TERRACOTTA_WALL);
+        add(ModBlocks.YELLOW_TERRACOTTA_SLAB, this::createSlabItemTable);
+
+        dropSelf(ModBlocks.LIME_TERRACOTTA_STAIRS);
+        dropSelf(ModBlocks.LIME_TERRACOTTA_WALL);
+        add(ModBlocks.LIME_TERRACOTTA_SLAB, this::createSlabItemTable);
+
+        dropSelf(ModBlocks.PINK_TERRACOTTA_STAIRS);
+        dropSelf(ModBlocks.PINK_TERRACOTTA_WALL);
+        add(ModBlocks.PINK_TERRACOTTA_SLAB, this::createSlabItemTable);
+
+        dropSelf(ModBlocks.GRAY_TERRACOTTA_STAIRS);
+        dropSelf(ModBlocks.GRAY_TERRACOTTA_WALL);
+        add(ModBlocks.GRAY_TERRACOTTA_SLAB, this::createSlabItemTable);
+
+        dropSelf(ModBlocks.LIGHT_GRAY_TERRACOTTA_STAIRS);
+        dropSelf(ModBlocks.LIGHT_GRAY_TERRACOTTA_WALL);
+        add(ModBlocks.LIGHT_GRAY_TERRACOTTA_SLAB, this::createSlabItemTable);
+
+        dropSelf(ModBlocks.CYAN_TERRACOTTA_STAIRS);
+        dropSelf(ModBlocks.CYAN_TERRACOTTA_WALL);
+        add(ModBlocks.CYAN_TERRACOTTA_SLAB, this::createSlabItemTable);
+
+        dropSelf(ModBlocks.PURPLE_TERRACOTTA_STAIRS);
+        dropSelf(ModBlocks.PURPLE_TERRACOTTA_WALL);
+        add(ModBlocks.PURPLE_TERRACOTTA_SLAB, this::createSlabItemTable);
+
+        dropSelf(ModBlocks.BLUE_TERRACOTTA_STAIRS);
+        dropSelf(ModBlocks.BLUE_TERRACOTTA_WALL);
+        add(ModBlocks.BLUE_TERRACOTTA_SLAB, this::createSlabItemTable);
+
+        dropSelf(ModBlocks.BROWN_TERRACOTTA_STAIRS);
+        dropSelf(ModBlocks.BROWN_TERRACOTTA_WALL);
+        add(ModBlocks.BROWN_TERRACOTTA_SLAB, this::createSlabItemTable);
+
+        dropSelf(ModBlocks.GREEN_TERRACOTTA_STAIRS);
+        dropSelf(ModBlocks.GREEN_TERRACOTTA_WALL);
+        add(ModBlocks.GREEN_TERRACOTTA_SLAB, this::createSlabItemTable);
+
+        dropSelf(ModBlocks.RED_TERRACOTTA_STAIRS);
+        dropSelf(ModBlocks.RED_TERRACOTTA_WALL);
+        add(ModBlocks.RED_TERRACOTTA_SLAB, this::createSlabItemTable);
+
+        dropSelf(ModBlocks.BLACK_TERRACOTTA_STAIRS);
+        dropSelf(ModBlocks.BLACK_TERRACOTTA_WALL);
+        add(ModBlocks.BLACK_TERRACOTTA_SLAB, this::createSlabItemTable);
+
+
+
         add(ModBlocks.MAGIK_ORE, createMultipleOreDrops(ModBlocks.MAGIK_ORE, Kitems.MAGIK_RAW_ORE, 2, 10));
         add(ModBlocks.DEEPSLATE_MAGIK_ORE, createMultipleOreDrops(ModBlocks.DEEPSLATE_MAGIK_ORE, Kitems.MAGIK_RAW_ORE, 2, 10));
 

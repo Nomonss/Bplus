@@ -6,6 +6,7 @@ import net.minecraft.resources.Identifier;
 
 import net.nomonss.bplus.block.ModBlocks;
 import net.nomonss.bplus.item.Kitems;
+import net.nomonss.bplus.registries.ModFuels;
 import net.nomonss.creativemodetab.ModCreativeModeTabs;
 import org.slf4j.Logger;
 import org.slf4j.LoggerFactory;
@@ -20,6 +21,7 @@ public class B1 implements ModInitializer {
 		ModCreativeModeTabs.registerModCreativeModeTabs();
 		Kitems.registerKitems();
 		ModBlocks.registerModBlocks();
+		ModFuels.registerFuel();
 	}
 
 	public static Identifier id(String path) {

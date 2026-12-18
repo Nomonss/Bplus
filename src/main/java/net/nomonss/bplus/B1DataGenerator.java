@@ -2,11 +2,7 @@ package net.nomonss.bplus;
 
 import net.fabricmc.fabric.api.datagen.v1.DataGeneratorEntrypoint;
 import net.fabricmc.fabric.api.datagen.v1.FabricDataGenerator;
-import net.minecraft.client.data.models.ModelProvider;
-import net.nomonss.bplus.datagen.ModBlockLootTableProvider;
-import net.nomonss.bplus.datagen.ModBlockTagsProvider;
-import net.nomonss.bplus.datagen.ModModelProvider;
-import net.nomonss.bplus.datagen.ModRecipeProvider;
+import net.nomonss.bplus.datagen.*;
 
 public class B1DataGenerator implements DataGeneratorEntrypoint {
 	@Override
@@ -17,6 +13,7 @@ public class B1DataGenerator implements DataGeneratorEntrypoint {
 		pack.addProvider(ModBlockTagsProvider::new);
 		pack.addProvider(ModBlockLootTableProvider::new);
 		pack.addProvider(ModRecipeProvider::new);
+		pack.addProvider(ModItemTagsProvider::new);
 
 	}
 }

@@ -10,6 +10,81 @@
   "block.bplus.magik_ore": "Magik Ore",
   "block.bplus.deepslate_magik_ore": "Deepslate Magik Ore",
   "block.bplus.magik_block": "Magik Block",
+  "block.bplus.smooth_stone_stairs": "Smooth Stone Stairs",
+  "block.bplus.smooth_stone_wall": "Smooth Stone Wall",
+
+  "block.bplus.terracotta_stairs": "Terracotta Stairs",
+  "block.bplus.terracotta_slab": "Terracotta Slab",
+  "block.bplus.terracotta_wall": "Terracotta Wall",
+
+  "block.bplus.white_terracotta_stairs": "White Terracotta Stairs",
+  "block.bplus.white_terracotta_slab": "White Terracotta Slab",
+  "block.bplus.white_terracotta_wall": "White Terracotta Wall",
+
+  "block.bplus.orange_terracotta_stairs": "Orange Terracotta Stairs",
+  "block.bplus.orange_terracotta_slab": "Orange Terracotta Slab",
+  "block.bplus.orange_terracotta_wall": "Orange Terracotta Wall",
+
+  "block.bplus.magenta_terracotta_stairs": "Magenta Terracotta Stairs",
+  "block.bplus.magenta_terracotta_slab": "Magenta Terracotta Slab",
+  "block.bplus.magenta_terracotta_wall": "Magenta Terracotta Wall",
+
+  "block.bplus.light_blue_terracotta_stairs": "Light Blue Terracotta Stairs",
+  "block.bplus.light_blue_terracotta_slab": "Light Blue Terracotta Slab",
+  "block.bplus.light_blue_terracotta_wall": "Light Blue Terracotta Wall",
+
+  "block.bplus.yellow_terracotta_stairs": "Yellow Terracotta Stairs",
+  "block.bplus.yellow_terracotta_slab": "Yellow Terracotta Slab",
+  "block.bplus.yellow_terracotta_wall": "Yellow Terracotta Wall",
+
+  "block.bplus.lime_terracotta_stairs": "Lime Terracotta Stairs",
+  "block.bplus.lime_terracotta_slab": "Lime Terracotta Slab",
+  "block.bplus.lime_terracotta_wall": "Lime Terracotta Wall",
+
+  "block.bplus.pink_terracotta_stairs": "Pink Terracotta Stairs",
+  "block.bplus.pink_terracotta_slab": "Pink Terracotta Slab",
+  "block.bplus.pink_terracotta_wall": "Pink Terracotta Wall",
+
+  "block.bplus.gray_terracotta_stairs": "Gray Terracotta Stairs",
+  "block.bplus.gray_terracotta_slab": "Gray Terracotta Slab",
+  "block.bplus.gray_terracotta_wall": "Gray Terracotta Wall",
+
+  "block.bplus.light_gray_terracotta_stairs": "Light Gray Terracotta Stairs",
+  "block.bplus.light_gray_terracotta_slab": "Light Gray Terracotta Slab",
+  "block.bplus.light_gray_terracotta_wall": "Light Gray Terracotta Wall",
+
+  "block.bplus.cyan_terracotta_stairs": "Cyan Terracotta Stairs",
+  "block.bplus.cyan_terracotta_slab": "Cyan Terracotta Slab",
+  "block.bplus.cyan_terracotta_wall": "Cyan Terracotta Wall",
+
+  "block.bplus.purple_terracotta_stairs": "Purple Terracotta Stairs",
+  "block.bplus.purple_terracotta_slab": "Purple Terracotta Slab",
+  "block.bplus.purple_terracotta_wall": "Purple Terracotta Wall",
+
+  "block.bplus.blue_terracotta_stairs": "Blue Terracotta Stairs",
+  "block.bplus.blue_terracotta_slab": "Blue Terracotta Slab",
+  "block.bplus.blue_terracotta_wall": "Blue Terracotta Wall",
+
+  "block.bplus.brown_terracotta_stairs": "Brown Terracotta Stairs",
+  "block.bplus.brown_terracotta_slab": "Brown Terracotta Slab",
+  "block.bplus.brown_terracotta_wall": "Brown Terracotta Wall",
+
+  "block.bplus.green_terracotta_stairs": "Green Terracotta Stairs",
+  "block.bplus.green_terracotta_slab": "Green Terracotta Slab",
+  "block.bplus.green_terracotta_wall": "Green Terracotta Wall",
+
+  "block.bplus.red_terracotta_stairs": "Red Terracotta Stairs",
+  "block.bplus.red_terracotta_slab": "Red Terracotta Slab",
+  "block.bplus.red_terracotta_wall": "Red Terracotta Wall",
+
+  "block.bplus.black_terracotta_stairs": "Black Terracotta Stairs",
+  "block.bplus.black_terracotta_slab": "Black Terracotta Slab",
+  "block.bplus.black_terracotta_wall": "Black Terracotta Wall",
+
   "creativemodetab.B1.blackbone_items": "Blackbone Items",
-  "creativemodetab.B1.blackbone_blocks": "Blackbone Blocks"
+  "creativemodetab.B1.blackbone_blocks": "Blackbone Blocks",
+  "tooltip.Kitems.magik_wand": "Press §eShift§r for more Information!",
+  "tooltip.Kitems.magik_wand.shift_down": "Its just like magik!!!!",
+  "tooltip.Kitems.magik": "Its pure MAGIK!!!!!!",
+  "tooltip.ModBlocks.magik_block.tooltip": "Right click it and find out!!!!"
 }

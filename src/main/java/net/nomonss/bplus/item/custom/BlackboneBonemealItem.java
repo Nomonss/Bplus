@@ -32,7 +32,6 @@ public class BlackboneBonemealItem extends Item {
     public BlackboneBonemealItem(final Item.Properties properties) {
         super(properties);
     }
-
     @Override
     public InteractionResult useOn(final UseOnContext context) {
         Level level = context.getLevel();

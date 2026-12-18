@@ -1,4 +1,7 @@
 // 26.1.2	-999999999-01-01T00:00:00	B1+/Tags for minecraft:block
-7b87b9d1a1cec52c62e27b6c639c582888f68f3b data/minecraft/tags/block/mineable/pickaxe.json
+1f85f051e8132ea62dea754667a7c1359987bf62 data/minecraft/tags/block/mineable/pickaxe.json
 518a4a90748db95bd86b516db771a07f557c53d4 data/minecraft/tags/block/needs_diamond_tool.json
 5da727d7aa979f37afdf18af168e39eaedcd9682 data/minecraft/tags/block/needs_iron_tool.json
+a82ce75f9c33007bbdf5a98d71abaef4e8bbbcc8 data/minecraft/tags/block/slabs.json
+4853aa63ab01946e0a99ff149a3a7541d694859e data/minecraft/tags/block/stairs.json
+55a6a5f7e6bee89fb555a6139f8dcf47c2aa0593 data/minecraft/tags/block/walls.json
