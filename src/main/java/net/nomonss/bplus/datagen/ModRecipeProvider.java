@@ -45,7 +45,7 @@ public class ModRecipeProvider extends FabricRecipeProvider {
                         .requires(Kitems.BLACKBONE)
                         .group("blackbone")
                         .save(output,"blackbone_bonemeal_from_blackbone");
-                shaped(RecipeCategory.MISC, Kitems.TITANIUM_INGOT) //idks
+                shaped(RecipeCategory.MISC, Kitems.TITANIUM_INGOT, 6) //idks
                         .pattern("RRD")
                         .pattern("RBD")
                         .pattern("BB ")

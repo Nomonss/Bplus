@@ -1,0 +1,22 @@
+{
+  "values": [
+    "bplus:terracotta_wall",
+    "bplus:white_terracotta_wall",
+    "bplus:orange_terracotta_wall",
+    "bplus:magenta_terracotta_wall",
+    "bplus:light_terracotta_wall",
+    "bplus:yellow_terracotta_wall",
+    "bplus:lime_terracotta_wall",
+    "bplus:pink_terracotta_wall",
+    "bplus:gray_terracotta_wall",
+    "bplus:light_gray_terracotta_wall",
+    "bplus:cyan_terracotta_wall",
+    "bplus:purple_terracotta_wall",
+    "bplus:blue_terracotta_wall",
+    "bplus:brown_terracotta_wall",
+    "bplus:green_terracotta_wall",
+    "bplus:red_terracotta_wall",
+    "bplus:black_terracotta_wall",
+    "bplus:smooth_stone_wall"
+  ]
+}
