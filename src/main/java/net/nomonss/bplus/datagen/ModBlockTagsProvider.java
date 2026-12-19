@@ -148,6 +148,10 @@ public class ModBlockTagsProvider extends FabricTagsProvider.BlockTagsProvider {
                 .add(ModBlocks.RED_TERRACOTTA_WALL)
                 .add(ModBlocks.BLACK_TERRACOTTA_WALL)
                 .add(ModBlocks.SMOOTH_STONE_WALL);
+        valueLookupBuilder(ModTags.Blocks.INCORRECT_FOR_TITANIUM_TOOL)
+                .addTag(BlockTags.NEEDS_DIAMOND_TOOL);
+        valueLookupBuilder(ModTags.Blocks.NEEDS_TITANIUM_TOOL)
+                .addTag(BlockTags.NEEDS_IRON_TOOL);
 
 
     }

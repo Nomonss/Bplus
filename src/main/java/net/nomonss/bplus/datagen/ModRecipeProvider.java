@@ -206,6 +206,90 @@ public class ModRecipeProvider extends FabricRecipeProvider {
                         .save(output);
                 slab(RecipeCategory.BUILDING_BLOCKS, ModBlocks.BLACK_TERRACOTTA_SLAB, Blocks.BLACK_TERRACOTTA);
                 wall(RecipeCategory.BUILDING_BLOCKS, ModBlocks.BLACK_TERRACOTTA_WALL, Blocks.BLACK_TERRACOTTA);
+                shaped(RecipeCategory.COMBAT, Kitems.TITANIUM_SWORD)
+                        .pattern("R")
+                        .pattern("R")
+                        .pattern("B")
+                        .define('R', Kitems.TITANIUM_INGOT)
+                        .define('B', Items.STICK)
+                        .unlockedBy(getHasName(Items.STICK), has(Items.STICK))
+                        .unlockedBy(getHasName(Kitems.TITANIUM_INGOT), has(Kitems.TITANIUM_INGOT))
+                        .save(output);
+                shaped(RecipeCategory.TOOLS, Kitems.TITANIUM_PICKAXE)
+                        .pattern("RRR")
+                        .pattern(" B ")
+                        .pattern(" B ")
+                        .define('R', Kitems.TITANIUM_INGOT)
+                        .define('B', Items.STICK)
+                        .unlockedBy(getHasName(Items.STICK), has(Items.STICK))
+                        .unlockedBy(getHasName(Kitems.TITANIUM_INGOT), has(Kitems.TITANIUM_INGOT))
+                        .save(output);
+                shaped(RecipeCategory.TOOLS, Kitems.TITANIUM_AXE)
+                        .pattern("RR")
+                        .pattern("BR")
+                        .pattern("B ")
+                        .define('R', Kitems.TITANIUM_INGOT)
+                        .define('B', Items.STICK)
+                        .unlockedBy(getHasName(Items.STICK), has(Items.STICK))
+                        .unlockedBy(getHasName(Kitems.TITANIUM_INGOT), has(Kitems.TITANIUM_INGOT))
+                        .save(output);
+                shaped(RecipeCategory.TOOLS, Kitems.TITANIUM_SHOVEL)
+                        .pattern("R")
+                        .pattern("B")
+                        .pattern("B")
+                        .define('R', Kitems.TITANIUM_INGOT)
+                        .define('B', Items.STICK)
+                        .unlockedBy(getHasName(Items.STICK), has(Items.STICK))
+                        .unlockedBy(getHasName(Kitems.TITANIUM_INGOT), has(Kitems.TITANIUM_INGOT))
+                        .save(output);
+                shaped(RecipeCategory.TOOLS, Kitems.TITANIUM_HOE)
+                        .pattern("RR")
+                        .pattern("B ")
+                        .pattern("B ")
+                        .define('R', Kitems.TITANIUM_INGOT)
+                        .define('B', Items.STICK)
+                        .unlockedBy(getHasName(Items.STICK), has(Items.STICK))
+                        .unlockedBy(getHasName(Kitems.TITANIUM_INGOT), has(Kitems.TITANIUM_INGOT))
+                        .save(output);
+                shaped(RecipeCategory.COMBAT, Kitems.TITANIUM_SPEAR)
+                        .pattern("  R")
+                        .pattern(" B ")
+                        .pattern("B  ")
+                        .define('R', Kitems.TITANIUM_INGOT)
+                        .define('B', Items.STICK)
+                        .unlockedBy(getHasName(Items.STICK), has(Items.STICK))
+                        .unlockedBy(getHasName(Kitems.TITANIUM_INGOT), has(Kitems.TITANIUM_INGOT))
+                        .save(output);
+
+                shaped(RecipeCategory.COMBAT, Kitems.TITANIUM_HELMET)
+                        .pattern("RRR")
+                        .pattern("R R")
+                        .define('R', Kitems.TITANIUM_INGOT)
+                        .unlockedBy(getHasName(Kitems.TITANIUM_INGOT), has(Kitems.TITANIUM_INGOT))
+                        .save(output);
+
+                shaped(RecipeCategory.COMBAT, Kitems.TITANIUM_CHESTPLATE)
+                        .pattern("R R")
+                        .pattern("RRR")
+                        .pattern("RRR")
+                        .define('R', Kitems.TITANIUM_INGOT)
+                        .unlockedBy(getHasName(Kitems.TITANIUM_INGOT), has(Kitems.TITANIUM_INGOT))
+                        .save(output);
+
+                shaped(RecipeCategory.COMBAT, Kitems.TITANIUM_LEGGINGS)
+                        .pattern("RRR")
+                        .pattern("R R")
+                        .pattern("R R")
+                        .define('R', Kitems.TITANIUM_INGOT)
+                        .unlockedBy(getHasName(Kitems.TITANIUM_INGOT), has(Kitems.TITANIUM_INGOT))
+                        .save(output);
+
+                shaped(RecipeCategory.COMBAT, Kitems.TITANIUM_BOOTS)
+                        .pattern("R R")
+                        .pattern("R R")
+                        .define('R', Kitems.TITANIUM_INGOT)
+                        .unlockedBy(getHasName(Kitems.TITANIUM_INGOT), has(Kitems.TITANIUM_INGOT))
+                        .save(output);
 
             }
         };

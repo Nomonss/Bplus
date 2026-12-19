@@ -8,6 +8,7 @@ import net.minecraft.client.data.models.model.ModelTemplate;
 import net.minecraft.client.data.models.model.ModelTemplates;
 import net.minecraft.world.level.block.Blocks;
 import net.nomonss.bplus.block.ModBlocks;
+import net.nomonss.bplus.item.BArmorMaterials;
 import net.nomonss.bplus.item.Kitems;
 
 public class ModModelProvider extends FabricModelProvider {
@@ -120,6 +121,19 @@ public class ModModelProvider extends FabricModelProvider {
         itemModelGenerators.generateFlatItem(Kitems.MAGIK_RAW_ORE, ModelTemplates.FLAT_ITEM);
         itemModelGenerators.generateFlatItem(Kitems.MAGIK, ModelTemplates.FLAT_ITEM);
         itemModelGenerators.generateFlatItem(Kitems.BARNACLE_TOOTH, ModelTemplates.FLAT_ITEM);
+        itemModelGenerators.generateFlatItem(Kitems.TITANIUM_HORSE_ARMOR, ModelTemplates.FLAT_ITEM);
+        itemModelGenerators.generateFlatItem(Kitems.TITANIUM_NAUTILUS_ARMOR, ModelTemplates.FLAT_ITEM);
         itemModelGenerators.generateFlatItem(Kitems.MAGIK_WAND, ModelTemplates.FLAT_HANDHELD_ITEM);
+        itemModelGenerators.generateFlatItem(Kitems.TITANIUM_SWORD, ModelTemplates.FLAT_HANDHELD_ITEM);
+        itemModelGenerators.generateFlatItem(Kitems.TITANIUM_PICKAXE, ModelTemplates.FLAT_HANDHELD_ITEM);
+        itemModelGenerators.generateFlatItem(Kitems.TITANIUM_AXE, ModelTemplates.FLAT_HANDHELD_ITEM);
+        itemModelGenerators.generateFlatItem(Kitems.TITANIUM_SHOVEL, ModelTemplates.FLAT_HANDHELD_ITEM);
+        itemModelGenerators.generateFlatItem(Kitems.TITANIUM_HOE, ModelTemplates.FLAT_HANDHELD_ITEM);
+        itemModelGenerators.generateSpear(Kitems.TITANIUM_SPEAR);
+
+        itemModelGenerators.generateTrimmableItem(Kitems.TITANIUM_HELMET, BArmorMaterials.TITANIUM_KEY, ItemModelGenerators.TRIM_PREFIX_HELMET, false);
+        itemModelGenerators.generateTrimmableItem(Kitems.TITANIUM_CHESTPLATE, BArmorMaterials.TITANIUM_KEY, ItemModelGenerators.TRIM_PREFIX_CHESTPLATE, false);
+        itemModelGenerators.generateTrimmableItem(Kitems.TITANIUM_LEGGINGS, BArmorMaterials.TITANIUM_KEY, ItemModelGenerators.TRIM_PREFIX_LEGGINGS, false);
+        itemModelGenerators.generateTrimmableItem(Kitems.TITANIUM_BOOTS, BArmorMaterials.TITANIUM_KEY, ItemModelGenerators.TRIM_PREFIX_BOOTS, false);
     }
 }

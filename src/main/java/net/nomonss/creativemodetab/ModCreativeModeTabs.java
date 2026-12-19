@@ -33,8 +33,8 @@ public class ModCreativeModeTabs {
 
                     }).build());
 
-    public static final CreativeModeTab FLUORITE_BLOCK_TAB = Registry.register(BuiltInRegistries.CREATIVE_MODE_TAB,
-            Identifier.fromNamespaceAndPath(B1.MOD_ID, "fluorite_blocks"),
+    public static final CreativeModeTab BLACKCONE_BLOCK_TAB = Registry.register(BuiltInRegistries.CREATIVE_MODE_TAB,
+            Identifier.fromNamespaceAndPath(B1.MOD_ID, "blackcone_blocks"),
             FabricCreativeModeTab.builder().icon(() -> new ItemStack(ModBlocks.BLACKBONE_BLOCK))
                     .title(Component.translatable("creativemodetab.B1.blackbone_blocks"))
                     .displayItems((parameters, output) -> {
@@ -113,6 +113,25 @@ public class ModCreativeModeTabs {
                         output.accept(ModBlocks.BLACK_TERRACOTTA_SLAB);
                         output.accept(ModBlocks.BLACK_TERRACOTTA_STAIRS);
                         output.accept(ModBlocks.BLACK_TERRACOTTA_WALL);
+
+                    }).build());
+    public static final CreativeModeTab BLACKBONE_TOOLS = Registry.register(BuiltInRegistries.CREATIVE_MODE_TAB,
+            Identifier.fromNamespaceAndPath(B1.MOD_ID, "blackcone_tools"),
+            FabricCreativeModeTab.builder().icon(() -> new ItemStack(Kitems.TITANIUM_INGOT))
+                    .title(Component.translatable("creativemodetab.B1.blackbone_tools"))
+                    .displayItems((parameters, output) -> {
+                        output.accept(Kitems.TITANIUM_SWORD);
+                        output.accept(Kitems.TITANIUM_PICKAXE);
+                        output.accept(Kitems.TITANIUM_AXE);
+                        output.accept(Kitems.TITANIUM_SHOVEL);
+                        output.accept(Kitems.TITANIUM_HOE);
+                        output.accept(Kitems.TITANIUM_SPEAR);
+                        output.accept(Kitems.TITANIUM_HELMET);
+                        output.accept(Kitems.TITANIUM_CHESTPLATE);
+                        output.accept(Kitems.TITANIUM_LEGGINGS);
+                        output.accept(Kitems.TITANIUM_BOOTS);
+                        output.accept(Kitems.TITANIUM_HORSE_ARMOR);
+                        output.accept(Kitems.TITANIUM_NAUTILUS_ARMOR);
 
                     }).build());
 

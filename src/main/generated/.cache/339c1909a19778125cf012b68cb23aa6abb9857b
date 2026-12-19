@@ -1,4 +1,6 @@
 // 26.1.2	-999999999-01-01T00:00:00	B1+/Tags for minecraft:block
+a249c46329a41538f49a564e1f14338aaf1be5a0 data/bplus/tags/block/incorrect_for_titanium_tool.json
+32b13946c4cd1f944b029659ccce5fcb2adad4ff data/bplus/tags/block/needs_titanium_tool.json
 1f85f051e8132ea62dea754667a7c1359987bf62 data/minecraft/tags/block/mineable/pickaxe.json
 518a4a90748db95bd86b516db771a07f557c53d4 data/minecraft/tags/block/needs_diamond_tool.json
 5da727d7aa979f37afdf18af168e39eaedcd9682 data/minecraft/tags/block/needs_iron_tool.json

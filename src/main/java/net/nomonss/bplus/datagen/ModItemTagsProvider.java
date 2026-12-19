@@ -5,6 +5,7 @@ import net.fabricmc.fabric.api.datagen.v1.provider.FabricTagsProvider;
 import net.minecraft.core.HolderLookup;
 import net.minecraft.resources.ResourceKey;
 import net.minecraft.tags.BlockTags;
+import net.minecraft.tags.ItemTags;
 import net.minecraft.world.item.Item;
 import net.minecraft.world.item.Items;
 import net.nomonss.bplus.block.ModBlocks;
@@ -93,5 +94,26 @@ public class ModItemTagsProvider extends FabricTagsProvider.ItemTagsProvider{
                 .add(Item.byBlock(ModBlocks.BLACK_TERRACOTTA_SLAB))
                 .add(Item.byBlock(ModBlocks.BLACK_TERRACOTTA_STAIRS))
                 .add(Item.byBlock(ModBlocks.BLACK_TERRACOTTA_WALL));
+        valueLookupBuilder(ItemTags.SWORDS)
+                .add(Kitems.TITANIUM_SWORD);
+        valueLookupBuilder(ItemTags.PICKAXES)
+                .add(Kitems.TITANIUM_PICKAXE);
+        valueLookupBuilder(ItemTags.AXES)
+                .add(Kitems.TITANIUM_AXE);
+        valueLookupBuilder(ItemTags.SHOVELS)
+                .add(Kitems.TITANIUM_SHOVEL);
+        valueLookupBuilder(ItemTags.HOES)
+                .add(Kitems.TITANIUM_HOE);
+        valueLookupBuilder(ItemTags.SPEARS)
+                .add(Kitems.TITANIUM_SPEAR);
+
+        valueLookupBuilder(ItemTags.HEAD_ARMOR)
+                .add(Kitems.TITANIUM_HELMET);
+        valueLookupBuilder(ItemTags.CHEST_ARMOR)
+                .add(Kitems.TITANIUM_CHESTPLATE);
+        valueLookupBuilder(ItemTags.LEG_ARMOR)
+                .add(Kitems.TITANIUM_LEGGINGS);
+        valueLookupBuilder(ItemTags.FOOT_ARMOR)
+                .add(Kitems.TITANIUM_BOOTS);
     }
 }

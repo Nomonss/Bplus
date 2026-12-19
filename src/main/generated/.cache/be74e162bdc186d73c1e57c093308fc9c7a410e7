@@ -1,3 +1,13 @@
 // 26.1.2	-999999999-01-01T00:00:00	B1+/Tags for minecraft:item
 62ba24d58341f599ca4cc2ad442c2a292ee9ca32 data/bplus/tags/item/terracotta_blocks.json
 dd1e07a48218bb7cc8913aeffe99e8d5f2f8a084 data/bplus/tags/item/transformable_items.json
+a2e8fb4af29ea68d35a6f11e85e0bd39d5329357 data/minecraft/tags/item/axes.json
+c4c94ee45f9140bb3a8490023ad43460549b681f data/minecraft/tags/item/chest_armor.json
+92455ddeacad04446b7cec09ab1677e54b3b7224 data/minecraft/tags/item/foot_armor.json
+1e3671614e14ace6e338616e1d4e3840a814b0b7 data/minecraft/tags/item/head_armor.json
+0cecf923284490221f454c60083a402660e11d5b data/minecraft/tags/item/hoes.json
+a489b1a521c21488a4b3f5333db8e108fc7491a3 data/minecraft/tags/item/leg_armor.json
+4ad013d2e4b698440ce8cea9d76e8c79ce97bb54 data/minecraft/tags/item/pickaxes.json
+baddad790fa2abf4e45e67b032d2305f66632fcd data/minecraft/tags/item/shovels.json
+e978b7b40e2de8490103f8aac026b75e4b23505f data/minecraft/tags/item/spears.json
+e7f80f51d1a07ab233e6b642c3583711ed3a0a72 data/minecraft/tags/item/swords.json

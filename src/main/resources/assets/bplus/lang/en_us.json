@@ -2,6 +2,18 @@
   "item.bplus.blackbone": "Black Bone",
   "item.bplus.blackbone_bonemeal": "Black Bone Bonemeal",
   "item.bplus.titanium_ingot": "Titanium Ingot",
+  "item.bplus.titanium_sword": "Titanium Sword",
+  "item.bplus.titanium_pickaxe": "Titanium Pickaxe",
+  "item.bplus.titanium_axe": "Titanium Axe",
+  "item.bplus.titanium_shovel": "Titanium Shovel",
+  "item.bplus.titanium_hoe": "Titanium Hoe",
+  "item.bplus.titanium_spear": "Titanium Spear",
+  "item.bplus.titanium_helmet": "Titanium Helmet",
+  "item.bplus.titanium_chestplate": "Titanium Chestplate",
+  "item.bplus.titanium_leggings": "Titanium Leggings",
+  "item.bplus.titanium_boots": "Titanium Boots",
+  "item.bplus.titanium_horse_armor": "Titanium Horse Armor",
+  "item.bplus.titanium_nautilus_armor": "Titanium Nautilus Armor",
   "item.bplus.magik_raw_ore": "Raw Magik Ore",
   "item.bplus.magik": "Magik",
   "item.bplus.barnacle_tooth": "Barnacle Tooth",
@@ -86,5 +98,6 @@
   "tooltip.Kitems.magik_wand": "Press §eShift§r for more Information!",
   "tooltip.Kitems.magik_wand.shift_down": "Its just like magik!!!!",
   "tooltip.Kitems.magik": "Its pure MAGIK!!!!!!",
-  "tooltip.ModBlocks.magik_block.tooltip": "Right click it and find out!!!!"
+  "tooltip.ModBlocks.magik_block.tooltip": "Right click it and find out!!!!",
+  "creativemodetab.B1.blackbone_tools": "Blackbone Tools"
 }
